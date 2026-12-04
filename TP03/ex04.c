@@ -15,3 +15,10 @@ int ft_sqrt(int number)
     }
     return (-1);
 }
+
+int main(void)
+{
+    printf("%d\n",ft_sqrt(2147483647));
+
+    return 0;
+}
