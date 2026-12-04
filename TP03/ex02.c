@@ -1,30 +1,20 @@
-#include <stdio.h>
+#include <unistd.h>
 
 void ft_triangle(int number)
 {
-    int     row;
-    int     col;
-    char    star;
-    char    newline;
+    int row = 1;
+    int col;
 
-    star = '*';
-    newline = '\n';
-    row = 1;
     while (row <= number)
-    {  col = 0;
+    {
+        col = 0;
         while (col < row)
         {
-            write(1, &star, 1);
+            write(1, "*", 1);
             col++;
         }
-        if (row < number)
-            write(1, &newline, 1);
+        if (row != number)
+            write(1, "\n", 1);
         row++;
     }
-}
-int main()
-{
-    ft_triangle(4);
-    return 0;
-
 }
