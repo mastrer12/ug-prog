@@ -2,10 +2,10 @@
 int ft_is_prime(int number)
 {
     int i;
-
+    i = 2;
     if (number < 2)
         return (0);
-    i = 2;
+   
     while (i * i <= number)
     {
         if (number % i == 0)
