@@ -1,3 +1,5 @@
+
+
 static int	ft_is_prime_local(int number)
 {
 	int	i;

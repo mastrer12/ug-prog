@@ -1,3 +1,5 @@
+
+
 int	ft_power(int number, int power)
 {
 	int	result;
@@ -12,3 +14,4 @@ int	ft_power(int number, int power)
 	}
 	return (result);
 }
+
