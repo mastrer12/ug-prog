@@ -14,15 +14,7 @@ int	ft_cumulative(int number)
 	}
 	return (sum);
 }
-int main(void)
-{
-	printf("%d\n", ft_cumulative(0));
-	printf("%d\n", ft_cumulative(1));
-	printf("%d\n", ft_cumulative(4));
-	printf("%d\n", ft_cumulative(100));
-	printf("%d\n", ft_cumulative(65535));
-	return 0;
-}
+
 
 
 

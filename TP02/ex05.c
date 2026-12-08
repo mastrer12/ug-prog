@@ -24,9 +24,4 @@ void ft_print_even_odd(int start, int end) {
 		}
 	}
 }
-int main(void)
-{
-     ft_print_even_odd(5, 10);
-   return 0;
 
-}
