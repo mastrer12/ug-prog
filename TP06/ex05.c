@@ -24,18 +24,3 @@ void ft_array_sort_asc(int tab[], int size)
     }
 }
 
-int main(void)
-{
-    int t[] = {5, 2, 9, 1};
-    int k;
-
-    ft_array_sort_asc(t, 4);
-    k = 0;
-    while (k < 4)
-    {
-        printf("%d ", t[k]);
-        k++;
-    }
-    printf("\n");
-    return (0);
-}

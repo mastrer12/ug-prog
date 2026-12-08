@@ -15,14 +15,4 @@ int	ft_array_cmp(int tab1[], int size1, int tab2[], int size2)
 }
 
 
-  {
-
-  int	a[] = {1, 2, 3};
-	int	b[] = {1, 2, 3};
-	int	c[] = {1, 2, 4};
-
-	printf("%d\n", ft_array_cmp(a, 3, b, 3));
-	printf("%d\n", ft_array_cmp(a, 3, c, 3));
-	printf("%d\n", ft_array_cmp(a, 3, b, 2));
-     
-   }
+ 
