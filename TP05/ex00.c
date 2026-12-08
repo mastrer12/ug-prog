@@ -1,3 +1,4 @@
+
 int ft_iterative_factorial(int nbr)
 {
     int result;
@@ -12,3 +13,4 @@ int ft_iterative_factorial(int nbr)
     }
     return (result);
 }
+

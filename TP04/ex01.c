@@ -1,19 +1,11 @@
 #include <unistd.h>
 
-void ft_square_two(int x, int y)
-{
-    int row;
-    int col;
-    char c;
-
-    row = 0;
-    while (row < y && x > 0)
-    {
+void ft_square_two(int x, int y) {
+    int row; int col;  char c; row = 0;
+    while (row < y && x > 0) {
         col = 0;
-        while (col < x)
-        {
-            if ((row == 0 || row == y - 1) && (col == 0 || col == x - 1))
-            {
+        while (col < x) {
+            if ((row == 0 || row == y - 1) && (col == 0 || col == x - 1)) {
                 if ((row == 0 && col == 0) || (row == y - 1 && col == x - 1))
                     c = '/';
                 else
@@ -31,4 +23,4 @@ void ft_square_two(int x, int y)
         write(1, "\n", 1);
         row++;
     }
-} <!</ 
+} 

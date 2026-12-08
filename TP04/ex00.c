@@ -1,28 +1,14 @@
 #include <unistd.h>
 
-void ft_square_one(int x, int y)
-{
-    int row;
-    int col;
-    char corner;
-    char hline;
-    char vline;
-    char space;
-    char newline;
-
-    corner = 'o';
-    hline = '-';
-    vline = '|';
-    space = ' ';
-    newline = '\n';
+void ft_square_one(int x, int y) {
+    int row; int col; char corner; char hline; char vline; char space;  char newline;
+    corner = 'o';  hline = '-';vline = '|'; space = ' '; newline = '\n';
     if (x <= 0 || y <= 0)
         return ;
     row = 0;
-    while (row < y)
-    {
+    while (row < y) {
         col = 0;
-        while (col < x)
-        {
+        while (col < x) {
             if ((row == 0 || row == y - 1) && (col == 0 || col == x - 1))
                 write(1, &corner, 1);
             else if (row == 0 || row == y - 1)

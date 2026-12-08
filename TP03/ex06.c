@@ -1,12 +1,12 @@
-
+#include <stdio.h>
 
 static int	ft_is_prime_local(int number)
 {
 	int	i;
-
-	if (number < 2)
+    i = 2;
+	if (number <= 2)
 		return (0);
-	i = 2;
+	
 	while (i <= number / i)
 	{
 		if (number % i == 0)
@@ -22,4 +22,12 @@ int	ft_find_next_prime(int number)
 	while (!ft_is_prime_local(number))
 		number++;
 	return (number);
+}
+int main(void)
+{
+    printf("%d\n", ft_find_next_prime(-10)); 
+    printf("%d\n", ft_find_next_prime(2)); 
+    printf("%d\n", ft_find_next_prime(8)); 
+    printf("%d\n", ft_find_next_prime(1000)); 
+    return (0);
 }

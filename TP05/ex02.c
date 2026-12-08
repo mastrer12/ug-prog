@@ -1,3 +1,4 @@
+
 int ft_recursive_power(int nbr, int power)
 {
     if (power < 0)

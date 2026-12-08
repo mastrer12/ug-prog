@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void ft_print_int_tab(int tab[], int size)
+void ft_get_average(int tab[], int size)
 {
     int i;
 
@@ -20,7 +20,7 @@ int main(void)
 {
     int mytab[] = {1, 2, 3, 1, 6, 8, 9, 9, 2000, -4};
 
-    ft_print_int_tab(mytab, 10);  
-    ft_print_int_tab(mytab, 0);   
+    ft_get_average(mytab, 10);  
+    ft_get_average(mytab, 0);   
     return (0);
 }

@@ -18,5 +18,5 @@ int main(void)
     int mytab[] = {1, 2, 3, 1, 6, 8, 9, 9, 2000, -4};
 
     ft_print_int_tab(mytab, size);
-    return (0);
+    return 1 ;
 }

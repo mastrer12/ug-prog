@@ -23,3 +23,11 @@ void	ft_triangle_v2(int number) {
 		x++;
 	}
 }
+int main (void)
+{
+
+ ft_triangle_v2(4);
+ ft_triangle_v2(0);
+ ft_triangle_v2(12);
+ return 0;
+}
