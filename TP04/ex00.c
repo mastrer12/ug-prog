@@ -1,8 +1,9 @@
 #include <unistd.h>
 
 void ft_square_one(int x, int y) {
-    int row; int col; char corner; char hline; char vline; char space;  char newline;
-    corner = 'o';  hline = '-';vline = '|'; space = ' '; newline = '\n';
+ int row; int col;  char corner; char hline; char vline; char space;  
+     char newline;
+  corner = 'o';  hline = '-';vline = '|'; space = ' '; newline = '\n';
     if (x <= 0 || y <= 0)
         return ;
     row = 0;

@@ -1,25 +1,24 @@
 #include <unistd.h>
 
-void ft_square_four(int x, int y) {
-    int row; int col; char c;
-    row = 0;
-    while (row < y && x > 0) {
-        col = 0;
-        while (col < x) {
-            if ((row == 0 || row == y - 1) && (col == 0 || col == x - 1)) {
-                if (row == 0)
-                    c = 'A';
-                else
-                    c = 'C';
-            }
-            else if (row == 0 || row == y - 1 || col == 0 || col == x - 1)
-                c = 'B';
-            else
-                c = ' ';
-            write(1, &c, 1);
-            col++;
-        }
-        write(1, "\n", 1);
-        row++;
-    }
+static void	ft_putchar(char c){write(1,&c,1);}
+
+static char	ft_get_char(int c,int r,int x,int y)
+{
+	if (x==1) return (r==0?'A':r==y-1?'C':'B');
+	if (y==1) return (c==0?'A':c==x-1?'C':'B');
+	if ((r==0&&c==0)||(r==y-1&&c==x-1)) return ('A');
+	if ((r==0&&c==x-1)||(r==y-1&&c==0)) return ('C');
+	if (r==0||r==y-1||c==0||c==x-1) return ('B');
+	return (' ');
+}
+
+void	ft_square_four(int x,int y)
+{
+	int r=0,c;
+	while (x>0&&y>0&&r<y){
+		c=0;
+		while (c<x) ft_putchar(ft_get_char(c++,r,x,y));
+		ft_putchar('\n');
+		r++;
+	}
 }
