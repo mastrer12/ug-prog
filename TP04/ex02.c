@@ -20,4 +20,7 @@ void	ft_square_three(int x,int y)
 		r++;
 	}
 }
-
+int main(void){
+    ft_square_three(5, 1);
+    return 0;
+}

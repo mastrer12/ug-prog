@@ -22,3 +22,7 @@ void	ft_square_four(int x,int y)
 		r++;
 	}
 }
+int main (void){
+    ft_square_four(5, 3);
+    return 0;
+}

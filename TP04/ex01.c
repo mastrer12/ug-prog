@@ -22,3 +22,7 @@ void	ft_square_two(int x,int y)
 		r++;
 	}
 }
+int main(){
+    ft_square_two(1,5);
+    return 0;
+}

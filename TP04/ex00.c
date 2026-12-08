@@ -24,3 +24,7 @@ void ft_square_one(int x, int y) {
         row++;
     }
 }
+int main(){
+    ft_square_one(5, 3);
+    return 0;
+}
