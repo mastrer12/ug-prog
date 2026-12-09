@@ -16,5 +16,12 @@ void	ft_pyramid(int number)
 		}
 		printf("\n");
 		i++;
-	}
+
+    }
+}
+int main()
+{
+    
+    ft_pyramid(4);
+    return 0;
 }
