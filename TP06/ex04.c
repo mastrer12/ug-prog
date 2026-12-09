@@ -1,3 +1,4 @@
+#include <stdio.h>
 int	ft_array_cmp(int tab1[], int size1, int tab2[], int size2)
 {
 	int	i;
@@ -12,6 +13,20 @@ int	ft_array_cmp(int tab1[], int size1, int tab2[], int size2)
 		i++;
 	}
 	return (1);
+}
+int main(void)
+{
+	
+	int tab3[] = {1,2}; int tab3[] = {1,2};
+	int tab3[] = {1,2};
+	int tab3[] = {1,3};
+	int tab3[] = {1,2};
+	int tab3[] = {1};
+
+	printf("%d\n", ft_array_cmp(tab1, 2, tab2, 3)); /* should print 1 */
+	printf("%d\n", ft_array_cmp(tab1, 2, tab3, 2)); /* should print 0 */
+	
+	return (0);
 }
 
 

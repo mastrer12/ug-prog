@@ -16,4 +16,3 @@ void	ft_print_number_len(int number)
 	}
 	printf("%d\n", len);
 }
-

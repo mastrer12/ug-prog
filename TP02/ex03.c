@@ -1,5 +1,3 @@
-#include <stdio.h>
-
 int	ft_cumulative(int number)
 {
 	int	i;
@@ -14,9 +12,3 @@ int	ft_cumulative(int number)
 	}
 	return (sum);
 }
-
-
-
-
-
-

@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void ft_pyramid(int number)
+void	ft_pyramid(int number)
 {
 	int	i;
 	int	j;
