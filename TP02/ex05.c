@@ -11,7 +11,7 @@ void	ft_print_even_odd(int start, int end) {
 			i++;
 		if (i <= end) {
 			if (p)
-				printf("Odb : ");
+				printf("Odd : ");
 			else
 				printf("Even : ");	
 			while (i <= end)
@@ -23,4 +23,5 @@ void	ft_print_even_odd(int start, int end) {
 		}
 	}
 }
+
 
