@@ -1,3 +1,4 @@
+#include <stdio.h>
 void ft_array_sort_asc(int tab[], int size)
 {
     int i;

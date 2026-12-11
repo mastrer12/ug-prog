@@ -1,4 +1,4 @@
-
+#include <stdio.h>
 int	ft_get_average(int tab[], int size)
 {
 	long	sum;
@@ -15,3 +15,4 @@ int	ft_get_average(int tab[], int size)
 	}
 	return (sum / size);
 }
+
