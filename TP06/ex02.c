@@ -1,25 +1,22 @@
-#include <stdio.h>
+#include <unistd.h>
 
-void	ft_print_2nd_elem(int *tab, int size)
+static void	ft_putnbr(int n)
 {
-	if (!tab || size < 2)
-	{
-		printf("Pas de 2eme element\n");
-		return ;
-	}
-	printf("%d\n", tab[1]);
+	char c;
+	if (n == -2147483648)
+		return ((void)write(1, "-2147483648", 11));
+	if (n < 0)
+		write(1, "-", 1), n = -n;
+	if (n > 9)
+		ft_putnbr(n / 10);
+	c = n % 10 + '0';
+	write(1, &c, 1);
 }
-int main(void)
-{
-    int t[] = {1, -5};
-    
-    int t1[] = {0, -2147483648};
-   
-    
-    
-    ft_print_2nd_elem(t, 2);   /* 20 */
-    ft_print_2nd_elem(t1, 2);   /* 20 */
 
-     /* Pas de 2eme element */
-    return (0);
+void	ft_print_2nd_elem(int tab[], int size)
+{
+	if (size < 2)
+		return ((void)write(1, "Pas de 2eme element\n", 20));
+	ft_putnbr(tab[1]);
+	write(1, "\n", 1);
 }

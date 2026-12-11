@@ -1,4 +1,3 @@
-#include <stdio.h>
 
 void	ft_array_cpy(int src[], int dest[], int size)
 {
@@ -7,7 +6,7 @@ void	ft_array_cpy(int src[], int dest[], int size)
 	i = 0;
 	while (i < size)
 	{
-		dest[i] = src[size - 1 - i]   
+		dest[i] = src[size - 1 - i];
 		i++;
 	}
 }

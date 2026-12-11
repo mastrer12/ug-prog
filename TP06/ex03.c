@@ -1,4 +1,3 @@
-#include <stdio.h>
 
 int ft_get_index(int tab[], int size, int search)
 {
