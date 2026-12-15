@@ -1,4 +1,4 @@
-#include <stdio.h>
+
 int	ft_array_cmp(int tab1[], int size1, int tab2[], int size2)
 {
 	int	i;

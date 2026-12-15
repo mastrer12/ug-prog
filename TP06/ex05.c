@@ -1,12 +1,11 @@
-#include <stdio.h>
-void ft_array_sort_asc(int tab[], int size)
-{
+
+void ft_array_sort_asc(int tab[], int size) {
     int i;
     int j;
     int temp;
 
     if (!tab || size <= 1)
-        return;
+        return ;
     i = 0;
     while (i < size - 1)
     {
@@ -23,4 +22,5 @@ void ft_array_sort_asc(int tab[], int size)
         }
         i++;
     }
-}
+  }  
+  
