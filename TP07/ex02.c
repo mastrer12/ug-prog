@@ -1,12 +1,14 @@
 
+
 void	ft_str_cpy(char *src, char *dest)
 {
-	int	index;
+	int	i;
 
-	index = 0;
-	while (src[index] != '\0')
+	i = 0;
+	while (src[i] && dest[i])
 	{
-		dest[index] = src[index];
-		index++;
+		dest[i] = src[i];
+		i++;
 	}
 }
+
