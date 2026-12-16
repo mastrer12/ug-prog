@@ -6,7 +6,6 @@ int	cmp(char *s1, char *s2)
 		s1++, s2++;
 	return (*s1 - *s2);
 }
-
 int	main(int ac, char **av)
 {
 	int i, j;
